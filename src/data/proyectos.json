@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bisonte",
+    "tipo": "dev",
+    "imagen": "/assets/proyectos/bisonte.webp",
+    "etiquetas": [
+      "React Native",
+      "TypeScript",
+      "Expo",
+      "SQLite"
+    ],
+    "web": "",
+    "codigo": "",
+    "fecha": "2026",
+    "es": {
+      "titulo": "Bisonte",
+      "texto": "App móvil para llevar los entrenamientos de gimnasio: ves lo que toca hoy, apuntas cada serie con un toque y sigues tu progreso. Calcula los discos de la barra y funciona sin cuenta ni conexión. En desarrollo."
+    },
+    "en": {
+      "titulo": "Bisonte",
+      "texto": "A mobile app for tracking gym workouts: see what's on today, log each set with one tap and follow your progress. It works out the plates for the bar, with no account or connection needed. In development."
+    }
+  },
+  {
+    "id": "tallylore",
+    "tipo": "dev",
+    "imagen": "/assets/proyectos/tallylore.webp",
+    "etiquetas": [
+      "Kotlin",
+      "Compose Multiplatform"
+    ],
+    "web": "",
+    "codigo": "",
+    "fecha": "2026",
+    "es": {
+      "titulo": "Tallylore",
+      "texto": "Biblioteca personal para seguir libros, series, películas, videojuegos y hábitos, con un resumen de cada mes. Es una app para Android y PC que comparten código y se sincronizan entre sí con cifrado. En desarrollo."
+    },
+    "en": {
+      "titulo": "Tallylore",
+      "texto": "A personal library for tracking books, series, films, video games and habits, with a monthly recap. The Android and PC apps share their code and sync with each other using encryption. In development."
+    }
+  },
+  {
+    "id": "acg",
+    "tipo": "dev",
+    "imagen": "/assets/proyectos/acg.webp",
+    "etiquetas": [
+      "Docusaurus",
+      "React",
+      "Docker"
+    ],
+    "web": "https://acg.ual.es/",
+    "codigo": "",
+    "es": {
+      "titulo": "Web del grupo de investigación ACG",
+      "texto": "Migré a Docusaurus la web del Applied Computing Group de la Universidad de Almería, con componentes propios en React. Después la mantuve y le añadí nuevas funciones."
+    },
+    "en": {
+      "titulo": "ACG research group website",
+      "texto": "I migrated the website of the Applied Computing Group (University of Almería) to Docusaurus, with custom React components. Later I maintained it and added new features."
+    },
+    "fecha": "2024 – 2025"
+  },
+  {
+    "id": "laboratorio",
+    "tipo": "ux",
+    "imagen": "/assets/proyectos/wot-lab.webp",
+    "etiquetas": [
+      "Figma",
+      "Vue",
+      "Docker"
+    ],
+    "web": "https://acg.ual.es/repo/wot-lab/",
+    "codigo": "",
+    "es": {
+      "titulo": "WoT Remote Lab",
+      "texto": "Laboratorio remoto del grupo ACG para ver y usar dispositivos conectados desde el navegador. En mis prácticas trabajé en la interfaz, con Figma y Vue, y en el middleware que une las API de los distintos dispositivos."
+    },
+    "en": {
+      "titulo": "WoT Remote Lab",
+      "texto": "The ACG group's remote lab for viewing and using connected devices from the browser. During my internship I worked on the interface, with Figma and Vue, and on the middleware that brings together the APIs of the different devices."
+    },
+    "fecha": "2022 – 2023"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "lugar": "Almería, Spain",
+  "titulos": { "experiencia": "Work experience", "formacion": "Education and training", "idiomas": "Language skills", "competencias": "Skills" },
+  "experiencia": [
+    { "puesto": "System Engineer", "empresa": "AG Solution", "fechas": "03/11/2025 - Present", "texto": "Work on manufacturing digitalisation projects using TrakSYS (MES), Ignition (SCADA/IIoT) and AVEVA PI (process data historian)." },
+    { "puesto": "Internship", "empresa": "Applied Computing Research Group", "fechas": "18/11/2024 - 17/05/2025", "texto": "Maintenance of the group's website (migrated during the previous contract), development of new features and services, and support for and development of applications for research projects." },
+    { "puesto": "Internship", "empresa": "Applied Computing Research Group", "fechas": "01/04/2024 - 30/09/2024", "texto": "Migration of the group's website to Docusaurus, development of custom React components, and deployment of a MongoDB cluster on Kubernetes connected to other applications' containers." },
+    { "puesto": "Internship", "empresa": "Applied Computing Research Group", "fechas": "07/11/2022 - 21/01/2023", "texto": "Containerization of applications with Docker, including the group's website. Development of Thing Descriptions for the lab and of a middleware to integrate the APIs of different devices. UI design in Figma and development of a web application mainly using Vue.js." }
+  ],
+  "formacion": [
+    { "titulo": "Master's Degree in Computer Engineering", "centro": "University of Almería", "fechas": "01/10/2024 - Present" },
+    { "titulo": "Bachelor's Degree in Computer Engineering", "centro": "University of Almería", "fechas": "01/09/2018 - 31/10/2024", "texto": "Specialization in Software Engineering" }
+  ],
+  "idiomas": { "materna": "Mother tongue(s): <b>Spanish</b>", "grupos": ["Understanding", "Speaking", "Writing"], "partes": ["Listening", "Reading", "Spoken production", "Spoken interaction"], "ingles": "English" },
+  "competencias": [
+    ["Industrial software (MES / SCADA)", "TrakSYS", "Ignition", "AVEVA PI"],
+    ["Development tools", "Git", "GitHub", "Eclipse", "Jenkins", "Docker", "Kubernetes"],
+    ["Design and editing tools", "Figma", "Adobe Photoshop", "Microsoft PowerPoint", "Microsoft Word", "Adobe Premiere", "Canva"],
+    ["Soft skills", "Teamwork", "Ethical commitment", "Responsibility at work"],
+    ["Programming languages", "Java", "JavaScript", "TypeScript", "C", "C#", "Swift", "JSON"],
+    ["Frontend", "CSS", "React", "Angular", "Vue"],
+    ["Backend", "NGINX", "Spring", "Node.js", "Express"],
+    ["Databases", "PostgreSQL", "MongoDB", "MySQL"]
+  ]
+}

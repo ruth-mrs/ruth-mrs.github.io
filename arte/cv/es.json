@@ -1,0 +1,25 @@
+{
+  "lugar": "Almería, España",
+  "titulos": { "experiencia": "Experiencia laboral", "formacion": "Educación y formación", "idiomas": "Idiomas", "competencias": "Competencias" },
+  "experiencia": [
+    { "puesto": "Ingeniería de sistemas (System Engineer)", "empresa": "AG Solution", "fechas": "03/11/2025 - Actualidad", "texto": "Proyectos de digitalización industrial con TrakSYS (MES), Ignition (SCADA/IIoT) y AVEVA PI (historización de datos de proceso)." },
+    { "puesto": "Prácticas", "empresa": "Grupo de Investigación de Informática Aplicada (ACG)", "fechas": "18/11/2024 - 17/05/2025", "texto": "Mantenimiento de la web del grupo (migrada durante el contrato anterior), desarrollo de nuevas funciones y servicios, y soporte y desarrollo de aplicaciones para proyectos de investigación." },
+    { "puesto": "Prácticas", "empresa": "Grupo de Investigación de Informática Aplicada (ACG)", "fechas": "01/04/2024 - 30/09/2024", "texto": "Migración de la web del grupo a Docusaurus, desarrollo de componentes propios en React y despliegue de un clúster de MongoDB en Kubernetes conectado con los contenedores de otras aplicaciones." },
+    { "puesto": "Prácticas", "empresa": "Grupo de Investigación de Informática Aplicada (ACG)", "fechas": "07/11/2022 - 21/01/2023", "texto": "Contenerización de aplicaciones con Docker, incluida la web del grupo. Desarrollo de Thing Descriptions para el laboratorio y de un middleware para integrar las API de distintos dispositivos. Diseño de interfaces en Figma y desarrollo de una aplicación web, principalmente con Vue.js." }
+  ],
+  "formacion": [
+    { "titulo": "Máster en Ingeniería Informática", "centro": "Universidad de Almería", "fechas": "01/10/2024 - Actualidad" },
+    { "titulo": "Grado en Ingeniería Informática", "centro": "Universidad de Almería", "fechas": "01/09/2018 - 31/10/2024", "texto": "Especialización en Ingeniería del Software" }
+  ],
+  "idiomas": { "materna": "Lengua materna: <b>español</b>", "grupos": ["Comprensión", "Expresión oral", "Escritura"], "partes": ["Comprensión auditiva", "Comprensión lectora", "Producción oral", "Interacción oral"], "ingles": "Inglés" },
+  "competencias": [
+    ["Software industrial (MES / SCADA)", "TrakSYS", "Ignition", "AVEVA PI"],
+    ["Herramientas de desarrollo", "Git", "GitHub", "Eclipse", "Jenkins", "Docker", "Kubernetes"],
+    ["Diseño y edición", "Figma", "Adobe Photoshop", "Microsoft PowerPoint", "Microsoft Word", "Adobe Premiere", "Canva"],
+    ["Competencias personales", "Trabajo en equipo", "Compromiso ético", "Responsabilidad en el trabajo"],
+    ["Lenguajes de programación", "Java", "JavaScript", "TypeScript", "C", "C#", "Swift", "JSON"],
+    ["Frontend", "CSS", "React", "Angular", "Vue"],
+    ["Backend", "NGINX", "Spring", "Node.js", "Express"],
+    ["Bases de datos", "PostgreSQL", "MongoDB", "MySQL"]
+  ]
+}

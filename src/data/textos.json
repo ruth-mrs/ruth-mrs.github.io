@@ -1,0 +1,336 @@
+{
+  "es": {
+    "descripcion": "Portfolio de desarrollo web, UX/UI e ilustración.",
+    "saltar": "Saltar al contenido",
+    "menu": "Menú",
+    "nav": {
+      "proyectos": "Proyectos",
+      "tecnologias": "Tecnologías",
+      "sobre": "Sobre mí",
+      "galeria": "Galería",
+      "aficiones": "Aficiones",
+      "contacto": "Contacto"
+    },
+    "hero": {
+      "saludo": "Hola, soy",
+      "verbos": {
+        "dev": "Programo",
+        "ux": "diseño",
+        "2d": "ilustro"
+      },
+      "y": "e",
+      "texto": "Estudié Ingeniería Informática y trabajo en digitalización industrial. Hago webs e interfaces, y también dibujo.",
+      "boton": "Ver proyectos"
+    },
+    "proyectos": {
+      "titulo": "Proyectos",
+      "texto": "Cosas reales en las que he trabajado.",
+      "ver": "Visitar la web",
+      "codigo": "Código",
+      "hecho": "Hecho con"
+    },
+    "galeria": {
+      "titulo": "Galería",
+      "texto": "Ilustración. Pulsa una imagen para verla en grande.",
+      "ejemplo": "Imágenes de ejemplo: sustitúyelas en src/data/galeria.json",
+      "cerrar": "Cerrar",
+      "anterior": "Anterior",
+      "siguiente": "Siguiente"
+    },
+    "filtros": {
+      "etiqueta": "Filtrar",
+      "todo": "Todo",
+      "dev": "Desarrollo",
+      "ux": "UX/UI"
+    },
+    "sobre": {
+      "titulo": "Sobre mí",
+      "grande": "Me gusta poder llevar una idea desde el primer boceto hasta la web publicada.",
+      "texto": "La ilustración es mi otra mitad.",
+      "cvTitulo": "Mi CV",
+      "cvTexto": "Experiencia, formación y herramientas en un PDF.",
+      "cvBoton": "Descargar CV",
+      "cvFalta": "Disponible pronto",
+      "cvMuestra": {
+        "oficio": "Desarrollo web · UX/UI · Ilustración",
+        "bloques": [
+          {
+            "titulo": "Perfil",
+            "lineas": [
+              [
+                "",
+                "Dos o tres frases sobre lo que haces y lo que buscas."
+              ]
+            ]
+          },
+          {
+            "titulo": "Experiencia",
+            "lineas": [
+              [
+                "Puesto, empresa",
+                "Fechas. Qué hiciste y qué conseguiste."
+              ],
+              [
+                "Puesto, empresa",
+                "Fechas. Qué hiciste y qué conseguiste."
+              ]
+            ]
+          },
+          {
+            "titulo": "Formación",
+            "lineas": [
+              [
+                "Estudios, centro",
+                "Fechas."
+              ]
+            ]
+          },
+          {
+            "titulo": "Herramientas",
+            "lineas": [
+              [
+                "",
+                "Las que usas a diario."
+              ]
+            ]
+          }
+        ]
+      },
+      "cvAbrir": "Abrir el CV en PDF",
+      "camino": [
+        {
+          "titulo": "Experiencia",
+          "pasos": [
+            [
+              "Desde 2025",
+              "Ingeniería de sistemas",
+              "AG Solution. Proyectos de digitalización industrial."
+            ],
+            [
+              "2022 – 2025",
+              "Prácticas de desarrollo web",
+              "Grupo de investigación ACG, Universidad de Almería. Webs, interfaces y despliegues, en tres periodos."
+            ]
+          ]
+        },
+        {
+          "titulo": "Estudios",
+          "pasos": [
+            [
+              "Desde 2024",
+              "Máster en Ingeniería Informática",
+              "Universidad de Almería."
+            ],
+            [
+              "2018 – 2024",
+              "Grado en Ingeniería Informática",
+              "Universidad de Almería. Especialización en Ingeniería del Software."
+            ]
+          ]
+        }
+      ]
+    },
+    "aficiones": {
+      "titulo": "Fuera del trabajo",
+      "texto": "Lo que me gusta, en pegatinas. Despega una y pégala donde quieras, o púlsala para saber más.",
+      "ayuda": "Con el teclado: Intro para abrir, flechas para mover.",
+      "reset": "Recolocar pegatinas",
+      "favoritos": "Favoritos"
+    },
+    "contacto": {
+      "titulo": "¿Hacemos algo juntos?",
+      "texto": "Escríbeme y cuéntame qué tienes en mente.",
+      "copiar": "Copiar correo",
+      "copiado": "Correo copiado"
+    },
+    "parches": {
+      "titulo": "Lo que llevo cosido",
+      "texto": "Los lenguajes y tecnologías con los que trabajo.",
+      "familias": {
+        "lenguaje": [
+          "Parche",
+          "lenguajes"
+        ],
+        "framework": [
+          "Pin",
+          "frameworks y entornos"
+        ],
+        "industrial": [
+          "Goma",
+          "software industrial"
+        ],
+        "herramienta": [
+          "Chapa",
+          "datos, servidores y herramientas"
+        ]
+      }
+    }
+  },
+  "en": {
+    "descripcion": "Portfolio of web development, UX/UI and illustration.",
+    "saltar": "Skip to content",
+    "menu": "Menu",
+    "nav": {
+      "proyectos": "Projects",
+      "tecnologias": "Tech",
+      "sobre": "About",
+      "galeria": "Gallery",
+      "aficiones": "Hobbies",
+      "contacto": "Contact"
+    },
+    "hero": {
+      "saludo": "Hi, I'm",
+      "verbos": {
+        "dev": "I code",
+        "ux": "design",
+        "2d": "illustrate"
+      },
+      "y": "and",
+      "texto": "I studied Computer Engineering and work in industrial digitalisation. I make websites and interfaces, and I draw too.",
+      "boton": "See projects"
+    },
+    "proyectos": {
+      "titulo": "Projects",
+      "texto": "Real things I have worked on.",
+      "ver": "Visit the site",
+      "codigo": "Code",
+      "hecho": "Made with"
+    },
+    "galeria": {
+      "titulo": "Gallery",
+      "texto": "Illustration. Select an image to see it larger.",
+      "ejemplo": "Sample images: replace them in src/data/galeria.json",
+      "cerrar": "Close",
+      "anterior": "Previous",
+      "siguiente": "Next"
+    },
+    "filtros": {
+      "etiqueta": "Filter",
+      "todo": "All",
+      "dev": "Development",
+      "ux": "UX/UI"
+    },
+    "sobre": {
+      "titulo": "About me",
+      "grande": "I like being able to take an idea from the first sketch to the published site.",
+      "texto": "Illustration is my other half.",
+      "cvTitulo": "My CV",
+      "cvTexto": "Experience, education and tools in one PDF.",
+      "cvBoton": "Download CV",
+      "cvFalta": "Available soon",
+      "cvMuestra": {
+        "oficio": "Web development · UX/UI · Illustration",
+        "bloques": [
+          {
+            "titulo": "Profile",
+            "lineas": [
+              [
+                "",
+                "Two or three sentences on what you do and what you are looking for."
+              ]
+            ]
+          },
+          {
+            "titulo": "Experience",
+            "lineas": [
+              [
+                "Role, company",
+                "Dates. What you did and what you achieved."
+              ],
+              [
+                "Role, company",
+                "Dates. What you did and what you achieved."
+              ]
+            ]
+          },
+          {
+            "titulo": "Education",
+            "lineas": [
+              [
+                "Course, school",
+                "Dates."
+              ]
+            ]
+          },
+          {
+            "titulo": "Tools",
+            "lineas": [
+              [
+                "",
+                "The ones you use every day."
+              ]
+            ]
+          }
+        ]
+      },
+      "cvAbrir": "Open the CV as a PDF",
+      "camino": [
+        {
+          "titulo": "Experience",
+          "pasos": [
+            [
+              "Since 2025",
+              "System engineering",
+              "AG Solution. Industrial digitalisation projects."
+            ],
+            [
+              "2022 – 2025",
+              "Web development internships",
+              "ACG research group, University of Almería. Websites, interfaces and deployments, over three periods."
+            ]
+          ]
+        },
+        {
+          "titulo": "Education",
+          "pasos": [
+            [
+              "Since 2024",
+              "Master's in Computer Engineering",
+              "University of Almería."
+            ],
+            [
+              "2018 – 2024",
+              "Bachelor's in Computer Engineering",
+              "University of Almería. Specialised in Software Engineering."
+            ]
+          ]
+        }
+      ]
+    },
+    "aficiones": {
+      "titulo": "Outside work",
+      "texto": "Things I like, as stickers. Peel one off and stick it wherever you want, or select it to find out more.",
+      "ayuda": "On a keyboard: Enter to open, arrow keys to move.",
+      "reset": "Reset stickers",
+      "favoritos": "Favourites"
+    },
+    "contacto": {
+      "titulo": "Shall we make something?",
+      "texto": "Write to me and tell me what you have in mind.",
+      "copiar": "Copy email",
+      "copiado": "Email copied"
+    },
+    "parches": {
+      "titulo": "Patches I have earned",
+      "texto": "The languages and technologies I work with.",
+      "familias": {
+        "lenguaje": [
+          "Patch",
+          "languages"
+        ],
+        "framework": [
+          "Pin",
+          "frameworks and runtimes"
+        ],
+        "industrial": [
+          "Rubber",
+          "industrial software"
+        ],
+        "herramienta": [
+          "Badge",
+          "data, servers and tools"
+        ]
+      }
+    }
+  }
+}

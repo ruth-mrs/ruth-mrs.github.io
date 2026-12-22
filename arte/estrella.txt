@@ -1,0 +1,13 @@
+/** Estrella modular: doce piezas encajadas, cada una ocupa dos caras vecinas. */
+function estrella() {
+  const R = 1.24, k = 0.93 * R, caras: Cara[] = [];
+  for (const a of [-1, 1]) for (const b of [-1, 1]) for (const c of [-1, 1]) {
+    const ejes: P[] = [[a * R, 0, 0], [0, b * R, 0], [0, 0, c * R]], pico: P = [a * k, b * k, c * k];
+    ['#f27fb4', '#f8c93c', '#8d97fa'].forEach((color, i) => {
+      const p = ejes[i], q = ejes[(i + 1) % 3], medio = p.map((x, j) => (x + q[j]) / 2) as P;
+      caras.push([color, p, medio, pico], [color, medio, q, pico]);
+    });
+  }
+  return new Group().add(plegar(caras, [0, 0, 0]));
+}
+

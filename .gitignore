@@ -1,0 +1,7 @@
+node_modules
+dist
+.astro
+
+# Datos personales: no publicar
+arte/cv/privado.json
+CV Ruth Rodriguez Simon ES.pdf

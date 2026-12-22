@@ -1,0 +1,147 @@
+{
+ "TrakSYS": {
+  "imagen": "/assets/parches/traksys.webp",
+  "ancho": 400,
+  "alto": 378
+ },
+ "Ignition": {
+  "imagen": "/assets/parches/ignition.webp",
+  "ancho": 400,
+  "alto": 200
+ },
+ "AVEVA PI": {
+  "imagen": "/assets/parches/aveva-pi.webp",
+  "ancho": 400,
+  "alto": 138
+ },
+ "Java": {
+  "imagen": "/assets/parches/java.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "JavaScript": {
+  "imagen": "/assets/parches/javascript.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "TypeScript": {
+  "imagen": "/assets/parches/typescript.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "C": {
+  "imagen": "/assets/parches/c.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "C#": {
+  "imagen": "/assets/parches/c-sharp.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Swift": {
+  "imagen": "/assets/parches/swift.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "CSS3": {
+  "imagen": "/assets/parches/css3.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "React": {
+  "imagen": "/assets/parches/react.webp",
+  "ancho": 400,
+  "alto": 346
+ },
+ "Angular": {
+  "imagen": "/assets/parches/angular.webp",
+  "ancho": 400,
+  "alto": 388
+ },
+ "Vue": {
+  "imagen": "/assets/parches/vue.webp",
+  "ancho": 400,
+  "alto": 337
+ },
+ "Node.js": {
+  "imagen": "/assets/parches/node-js.webp",
+  "ancho": 400,
+  "alto": 388
+ },
+ "Express": {
+  "imagen": "/assets/parches/express.webp",
+  "ancho": 400,
+  "alto": 245
+ },
+ "Spring": {
+  "imagen": "/assets/parches/spring.webp",
+  "ancho": 400,
+  "alto": 390
+ },
+ "NGINX": {
+  "imagen": "/assets/parches/nginx.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "PostgreSQL": {
+  "imagen": "/assets/parches/postgresql.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "MongoDB": {
+  "imagen": "/assets/parches/mongodb.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "MySQL": {
+  "imagen": "/assets/parches/mysql.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Docker": {
+  "imagen": "/assets/parches/docker.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Kubernetes": {
+  "imagen": "/assets/parches/kubernetes.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Jenkins": {
+  "imagen": "/assets/parches/jenkins.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Git": {
+  "imagen": "/assets/parches/git.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "GitHub": {
+  "imagen": "/assets/parches/github.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Figma": {
+  "imagen": "/assets/parches/figma.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Photoshop": {
+  "imagen": "/assets/parches/photoshop.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Premiere": {
+  "imagen": "/assets/parches/premiere.webp",
+  "ancho": 400,
+  "alto": 400
+ },
+ "Canva": {
+  "imagen": "/assets/parches/canva.webp",
+  "ancho": 400,
+  "alto": 400
+ }
+}

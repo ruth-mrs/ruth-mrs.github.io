@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8" /><title>Taller</title></head>
+<body style="margin:0;background:#8a6a48;display:grid;grid-template-columns:repeat(5,1fr);align-items:start">
+<script>
+  import { renderizar, texturas } from '../../arte/pegatinas';
+  const s = await renderizar(), t = await texturas();
+  for (const p of [...t, ...s]) { p.lienzo.style.width = '100%'; document.body.append(p.lienzo); }
+  let n = 0;
+  for (const [dir, l] of [['stickers', s], ['texturas', t]] as const)
+    for (const p of l) { await fetch('http://localhost:4399/' + dir + '/' + p.nombre + '.webp', { method: 'POST', body: p.blob }); n++; }
+  Object.assign(window, { hecho: n, pliegues: Object.fromEntries(s.map((p) => [p.nombre, p.pliegue])) });
+  document.title = 'Listo';
+</script></body></html>

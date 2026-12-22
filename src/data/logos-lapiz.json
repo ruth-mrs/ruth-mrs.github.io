@@ -1,0 +1,57 @@
+{
+ "TypeScript": {
+  "imagen": "/assets/parches/lapiz-typescript.webp",
+  "ancho": 178,
+  "alto": 180
+ },
+ "React": {
+  "imagen": "/assets/parches/lapiz-react.webp",
+  "ancho": 197,
+  "alto": 180
+ },
+ "Vue": {
+  "imagen": "/assets/parches/lapiz-vue.webp",
+  "ancho": 206,
+  "alto": 180
+ },
+ "Docker": {
+  "imagen": "/assets/parches/lapiz-docker.webp",
+  "ancho": 296,
+  "alto": 180
+ },
+ "Figma": {
+  "imagen": "/assets/parches/lapiz-figma.webp",
+  "ancho": 127,
+  "alto": 180
+ },
+ "Docusaurus": {
+  "imagen": "/assets/parches/lapiz-docusaurus.webp",
+  "ancho": 208,
+  "alto": 180
+ },
+ "React Native": {
+  "imagen": "/assets/parches/lapiz-react-native.webp",
+  "ancho": 197,
+  "alto": 180
+ },
+ "Expo": {
+  "imagen": "/assets/parches/lapiz-expo.webp",
+  "ancho": 197,
+  "alto": 180
+ },
+ "SQLite": {
+  "imagen": "/assets/parches/lapiz-sqlite.webp",
+  "ancho": 167,
+  "alto": 180
+ },
+ "Kotlin": {
+  "imagen": "/assets/parches/lapiz-kotlin.webp",
+  "ancho": 181,
+  "alto": 180
+ },
+ "Compose Multiplatform": {
+  "imagen": "/assets/parches/lapiz-compose-multiplatform.webp",
+  "ancho": 167,
+  "alto": 180
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "nombre": "Ruth María Rodríguez Simón",
+  "nombreCorto": "Ruth Rodríguez",
+  "mostrarGaleria": false,
+  "contacto": {
+    "email": "ruth.rodriguez.simon@gmail.com",
+    "github": "",
+    "linkedin": "",
+    "instagram": "",
+    "artstation": ""
+  },
+  "cv": { "es": "/cv/cv-es.pdf", "en": "/cv/cv-en.pdf" }
+}

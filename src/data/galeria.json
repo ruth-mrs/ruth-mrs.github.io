@@ -1,0 +1,6 @@
+[
+  {"id":"noche","imagen":"/assets/galeria/noche.svg","ancho":600,"alto":800,"es":"Noche en la montaña","en":"Night in the mountains"},
+  {"id":"gato","imagen":"/assets/galeria/gato.svg","ancho":600,"alto":640,"es":"Gato en la ventana","en":"Cat in the window"},
+  {"id":"ola","imagen":"/assets/galeria/ola.svg","ancho":600,"alto":480,"es":"Mar al atardecer","en":"Sea at sunset"},
+  {"id":"planta","imagen":"/assets/galeria/planta.svg","ancho":600,"alto":780,"es":"Planta de interior","en":"House plant"}
+]

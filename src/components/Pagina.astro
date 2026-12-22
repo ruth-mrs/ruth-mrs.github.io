@@ -1,0 +1,263 @@
+---
+import '@fontsource-variable/gabarito';
+import '@fontsource-variable/figtree';
+import '@fontsource-variable/caveat';
+import '../styles/global.css';
+import fs from 'node:fs';
+import parches from '../data/parches.json';
+import dibujadas from '../data/parches-imagenes.json';
+import { repartir } from '../reparto';
+import sitio from '../data/sitio.json';
+import { t, type Lang } from '../lib';
+import Proyectos from './Proyectos';
+import Galeria from './Galeria';
+import Aficiones from './Aficiones';
+
+const { lang } = Astro.props as { lang: Lang };
+const tx = t(lang);
+// La galería se enciende con "mostrarGaleria" en sitio.json; apagada, tampoco sale en el menú
+const conGaleria = sitio.mostrarGaleria;
+const secciones = Object.entries(tx.nav).filter(([id]) => id !== 'galeria' || conGaleria);
+const disciplinas = [
+  { id: 'dev', sticker: 'codigo', destino: '#proyectos' },
+  { id: 'ux', sticker: 'cursor', destino: '#proyectos' },
+  { id: '2d', sticker: 'lapiz', destino: conGaleria ? '#galeria' : '#aficiones' },
+] as const;
+const { email, ...redes } = sitio.contacto;
+const enlaces = Object.entries(redes).filter(([, url]) => url);
+const nombreRed: Record<string, string> = { github: 'GitHub', linkedin: 'LinkedIn', instagram: 'Instagram', artstation: 'ArtStation' };
+// El botón del CV se activa solo cuando el PDF existe en /public/cv
+const muestra = tx.sobre.cvMuestra;
+const hayCv = fs.existsSync(`./public${sitio.cv[lang]}`);
+
+// Parches, pines y chapas: posición, giro y tamaño, para escritorio y para móvil
+interface Pieza { nombre: string; familia: string; tamano: number }
+const imagenes: Record<string, { imagen: string; ancho: number; alto: number }> = dibujadas;
+const lista: Pieza[] = parches;
+const ANCHO = 1150, ALTO = 820, ANCHO_M = 340, ALTO_M = 1420, REDUCE = 0.68;
+const enGrande = repartir(lista.map((p) => p.tamano), ANCHO, ALTO, 24);
+const enMovil = repartir(lista.map((p) => p.tamano * REDUCE), ANCHO_M, ALTO_M, 20);
+const piezas = lista.map((p, i) => {
+  const giro = ((i * 47) % 37) - 18, colgado = ((i * 29) % 15) - 7;
+  const dibujo = imagenes[p.nombre];
+  if (!dibujo) throw new Error(`Falta la imagen de "${p.nombre}": ejecuta node arte/parches/generar.mjs`);
+  return { ...p, ...dibujo, estilo: `--x:${enGrande[i].x.toFixed(2)}%;--y:${enGrande[i].y.toFixed(2)}%;--w:${((p.tamano / ANCHO) * 100).toFixed(2)}%;--mx:${enMovil[i].x.toFixed(2)}%;--my:${enMovil[i].y.toFixed(2)}%;--mw:${((p.tamano * REDUCE / ANCHO_M) * 100).toFixed(2)}%;--giro:${giro}deg;--e:${colgado}deg` };
+});
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={tx.descripcion} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${sitio.nombre} · Portfolio`} />
+    <meta property="og:description" content={tx.descripcion} />
+    <meta name="theme-color" content="#4651cd" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{`${sitio.nombre} · Portfolio`}</title>
+  </head>
+  <body>
+    <a class="saltar" href="#proyectos">{tx.saltar}</a>
+    <header class="barra">
+      <a class="marca" href="#inicio">{sitio.nombreCorto}</a>
+      <nav class="ancha" aria-label={tx.menu}>
+        {secciones.map(([id, n]) => <a href={`#${id}`}>{n}</a>)}
+        <i class="corredera"></i>
+      </nav>
+      <div class="idiomas">
+        <a href="/" lang="es" hreflang="es" aria-label="Español" aria-current={lang === 'es' ? 'true' : undefined}>ES</a>
+        <a href="/en/" lang="en" hreflang="en" aria-label="English" aria-current={lang === 'en' ? 'true' : undefined}>EN</a>
+      </div>
+      <details class="menu">
+        <summary>{tx.menu}</summary>
+        <nav aria-label={tx.menu}>{secciones.map(([id, n]) => <a href={`#${id}`}>{n}</a>)}</nav>
+      </details>
+    </header>
+
+    <main>
+      <section class="banda hero" id="inicio">
+        <div class="texto">
+          <p class="saludo">{tx.hero.saludo} {sitio.nombre}</p>
+          <h1>
+            {disciplinas.map((d, i) => (
+              <Fragment>
+                {i === 2 && `${tx.hero.y} `}<a href={d.destino} data-filtro={d.id} data-k={d.id}>{tx.hero.verbos[d.id]}</a>{[', ', ' ', '.'][i]}
+              </Fragment>
+            ))}
+          </h1>
+          <p>{tx.hero.texto}</p>
+          <p class="acciones">
+            <a class="boton" href="#proyectos" data-filtro="todo">{tx.hero.boton}</a>
+            {hayCv && <a class="simple" href={sitio.cv[lang]} download>{tx.sobre.cvBoton}</a>}
+          </p>
+        </div>
+        <div class="collage" aria-hidden="true">
+          {disciplinas.map((d) => (
+            <a href={d.destino} data-filtro={d.id} data-k={d.id} tabindex="-1">
+              <img src={`/assets/stickers/${d.sticker}.webp`} alt="" width="720" height="720" />
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section class="banda clara" id="proyectos">
+        <div class="rotulo">
+          <h2>{tx.proyectos.titulo}</h2>
+          <p>{tx.proyectos.texto}</p>
+        </div>
+        <Proyectos client:load lang={lang} tx={tx.proyectos} filtros={tx.filtros} />
+      </section>
+
+      <section class="banda vaquera" id="tecnologias">
+        <div class="cabecera">
+          <div class="cosida">
+            <h2>{tx.parches.titulo}</h2>
+            <p>{tx.parches.texto}</p>
+          </div>
+          <dl class="composicion">
+            {Object.entries(tx.parches.familias).map(([id, [pieza, que]]) => <div class={id}><dt>{pieza}</dt><dd>{que}</dd></div>)}
+          </dl>
+        </div>
+        <ul class="parches">
+          {piezas.map((p) => (
+            <li class={p.familia} style={p.estilo}>
+              <img src={p.imagen} alt="" width={p.ancho} height={p.alto} loading="lazy" decoding="async" />
+              <span>{p.nombre}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="banda clara sobre" id="sobre">
+        <div class="libreta">
+          <h2>{tx.sobre.titulo}</h2>
+          <p class="grande">{tx.sobre.grande}</p>
+          {tx.sobre.camino.map((bloque) => (
+            <section class="camino">
+              <h3>{bloque.titulo}</h3>
+              <dl>
+                {bloque.pasos.map(([cuando, que, donde]) => <div><dt>{cuando}</dt><dd><strong>{que}</strong>{donde}</dd></div>)}
+              </dl>
+            </section>
+          ))}
+          <p class="nota">{tx.sobre.texto}</p>
+        </div>
+        <div class="cv">
+          <img class="clip" src="/assets/stickers/clip.webp" alt="" width="240" height="240" />
+          <img class="pegada" src="/assets/stickers/lapiz.webp" alt="" width="720" height="720" />
+          <div class="folio">
+            {hayCv
+              ? <a href={sitio.cv[lang]} aria-label={tx.sobre.cvAbrir}><img src={`/cv/hoja-${lang}.webp`} alt="" width="1200" height="1697" loading="lazy" /></a>
+              : (
+                <div class="muestra" aria-hidden="true">
+                  <b>{sitio.nombre}</b>
+                  <i>{muestra.oficio}</i>
+                  {muestra.bloques.map((b) => (
+                    <section>
+                      <h4>{b.titulo}</h4>
+                      {b.lineas.map((l) => <p><strong>{l[0]}</strong><span>{l[1]}</span></p>)}
+                    </section>
+                  ))}
+                </div>
+              )}
+          </div>
+          <div class="pie">
+            <p>{tx.sobre.cvTexto}</p>
+            {hayCv
+              ? <a class="boton" href={sitio.cv[lang]} download>{tx.sobre.cvBoton}</a>
+              : <span class="pronto">{tx.sobre.cvFalta}</span>}
+          </div>
+        </div>
+      </section>
+
+      {conGaleria && <section class="banda noche" id="galeria">
+        <div class="rotulo">
+          <h2>{tx.galeria.titulo}</h2>
+          <p>{tx.galeria.texto}</p>
+        </div>
+        <Galeria client:load lang={lang} tx={tx.galeria} />
+        <p class="menor">{tx.galeria.ejemplo}</p>
+      </section>}
+
+      <section class="banda aficiones" id="aficiones">
+        <div class="rotulo">
+          <h2>{tx.aficiones.titulo}</h2>
+          <p>{tx.aficiones.texto}</p>
+        </div>
+        <Aficiones client:load lang={lang} tx={tx.aficiones} />
+      </section>
+    </main>
+
+    <footer class="banda contacto" id="contacto">
+      <h2>{tx.contacto.titulo}</h2>
+      <p>{tx.contacto.texto}</p>
+      <a class="correo" href={`mailto:${email}`}>{email}</a>
+      <button class="copiar" type="button" data-correo={email} data-hecho={tx.contacto.copiado} aria-live="polite">{tx.contacto.copiar}</button>
+      {enlaces.length > 0 && <p class="enlaces">{enlaces.map(([r, url]) => <a href={url}>{nombreRed[r] ?? r}</a>)}</p>}
+    </footer>
+
+    <script>
+      // Las figuras de papel se cargan aparte, después del contenido; mientras tanto se ven los stickers
+      const collage = document.querySelector<HTMLElement>('.collage');
+      if (collage) {
+        import('../escena3d')
+          .then(({ montarEscena }) => montarEscena(collage))
+          .catch((e) => console.warn('Portada sin figuras:', e));
+      }
+
+      // La corredera de la regla se coloca sobre la sección que se está viendo
+      const regla = document.querySelector<HTMLElement>('.ancha')!, corredera = regla.querySelector<HTMLElement>('.corredera')!;
+      const colocar = () => {
+        const actual = regla.querySelector<HTMLElement>('[aria-current]');
+        corredera.classList.toggle('puesta', !!actual);
+        if (!actual) return;
+        corredera.style.setProperty('--desde', `${actual.offsetLeft - 11}px`);
+        corredera.style.setProperty('--ancho', `${actual.offsetWidth + 22}px`);
+      };
+      const zonas = [...document.querySelectorAll<HTMLElement>('main > section[id], footer[id]')];
+      let vista = '';
+      const mirar = () => {
+        // El pie es corto y no llega a media pantalla: al final de la página, cuenta como sección actual
+        const alFinal = scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+        const zona = alFinal ? zonas.at(-1)! : zonas.findLast((z) => z.getBoundingClientRect().top <= innerHeight * 0.4) ?? zonas[0];
+        if (zona.id === vista) return;
+        vista = zona.id;
+        for (const e of document.querySelectorAll('.barra nav a')) {
+          if (e.getAttribute('href') === `#${vista}`) e.setAttribute('aria-current', 'location');
+          else e.removeAttribute('aria-current');
+        }
+        colocar();
+      };
+      addEventListener('scroll', mirar, { passive: true });
+      new ResizeObserver(mirar).observe(document.body);
+      mirar();
+      new ResizeObserver(colocar).observe(regla);
+
+      // Al cambiar de idioma se sigue en la misma sección
+      document.querySelector('.idiomas')!.addEventListener('click', (e) => {
+        const enlace = (e.target as Element).closest('a');
+        if (enlace) enlace.hash = vista === 'inicio' ? '' : vista;
+      });
+
+      // Copiar el correo, para quien no tiene un programa de correo configurado
+      const copiar = document.querySelector<HTMLButtonElement>('.copiar')!, textoCopiar = copiar.textContent;
+      copiar.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(copiar.dataset.correo!);
+          copiar.textContent = copiar.dataset.hecho!;
+          setTimeout(() => { copiar.textContent = textoCopiar; }, 2500);
+        } catch {
+          // Sin permiso para copiar: se deja el correo seleccionado
+          getSelection()?.selectAllChildren(document.querySelector('.correo')!);
+        }
+      });
+
+      // El menú móvil se cierra al elegir una sección
+      const menu = document.querySelector<HTMLDetailsElement>('.menu');
+      menu?.addEventListener('click', (e) => {
+        if ((e.target as Element).closest('a')) menu.open = false;
+      });
+    </script>
+  </body>
+</html>
